@@ -45,8 +45,9 @@ The notebook reads `data/netflix_titles.csv` if present and falls back to the UR
 
 ```
 netflix_eda.ipynb     Full analysis with executed outputs and charts
-data/netflix_titles.csv  Dataset snapshot used for the run
 ```
+
+The dataset is not committed here. The notebook downloads it from the source link above on first run (about 3 MB) and caches nothing else.
 
 ## How to run
 
